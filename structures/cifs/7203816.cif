@@ -1,0 +1,216 @@
+#------------------------------------------------------------------------------
+#$Date: 2016-02-16 03:10:39 +0200 (Tue, 16 Feb 2016) $
+#$Revision: 176453 $
+#$URL: file:///home/coder/svn-repositories/_RELOADED_COD/cod-reloaded/cif/7/20/38/7203816.cif $
+#------------------------------------------------------------------------------
+#
+# This file is available in the Crystallography Open Database (COD),
+# http://www.crystallography.net/
+#
+# All data on this site have been placed in the public domain by the
+# contributors.
+#
+data_7203816
+loop_
+_publ_author_name
+'Kabbour, Houria'
+'Cario, Laurent'
+'Boucher, Florent'
+_publ_section_title
+;
+ Rational design of new inorganic compounds with the ZrSiCuAs structure
+ type using 2D building blocks
+;
+_journal_issue                   34
+_journal_name_full               'Journal of Materials Chemistry'
+_journal_page_first              3525
+_journal_paper_doi               10.1039/b506031a
+_journal_volume                  15
+_journal_year                    2005
+_chemical_formula_sum            'Ba F Mn P'
+_chemical_formula_weight         242.25
+_chemical_name_systematic        ' ?'
+_space_group_IT_number           129
+_symmetry_cell_setting           tetragonal
+_symmetry_space_group_name_Hall  '-P 4a 2a'
+_symmetry_space_group_name_H-M   'P 4/n m m :2'
+_cell_angle_alpha                90.00000
+_cell_angle_beta                 90.00000
+_cell_angle_gamma                90.00000
+_cell_formula_units_Z            2
+_cell_length_a                   4.17927(9)
+_cell_length_b                   4.17927(9)
+_cell_length_c                   9.5040(2)
+_cell_volume                     166.000(6)
+_computing_structure_refinement  FULLPROF
+_diffrn_ambient_temperature      293
+_diffrn_radiation_type           'X-ray CuK\a'
+_diffrn_source                   ' X-ray tube'
+_exptl_crystal_density_diffrn    4.846
+_pd_instr_location               ' ?'
+_pd_meas_2theta_range_inc        0.030000
+_pd_meas_2theta_range_max        120.00000
+_pd_meas_2theta_range_min        0.00000
+_pd_meas_number_of_points        4001
+_pd_proc_2theta_range_inc        0.030000
+_pd_proc_2theta_range_max        120.0236
+_pd_proc_2theta_range_min        0.0236
+_pd_proc_ls_pref_orient_corr     ' ?'
+_pd_proc_ls_prof_R_factor        1.5805
+_pd_proc_ls_prof_wR_expected     0.9982
+_pd_proc_ls_prof_wR_factor       2.1748
+_pd_proc_wavelength              1.540590
+_pd_spec_mounting                ' ?'
+_refine_ls_number_parameters     17
+_refine_ls_number_reflns         103
+_refine_ls_number_restraints     0
+_refine_ls_R_I_factor            3.3803
+_cod_data_source_file            b506031a.txt
+_cod_data_source_block           phase_1_c
+_cod_depositor_comments
+;
+The following automatic conversions were performed:
+'_symmetry_cell_setting' value 'Tetragonal' changed to 'tetragonal'
+according to '/home/adriana/struct/CIF-dictionaries/cif_core.dic'
+dictionary named 'cif_core.dic' version 2.4.1 from 2010-06-29.
+
+Automatic conversion script
+Id: cif_fix_enum 1555 2011-01-17 13:19:09Z saulius 
+
+The following automatic conversions were performed:
+
+'_diffrn_ambient_temperature' value '293K' was changed to '293' - the
+value should be numeric and without a unit designator.
+
+Automatic conversion script
+Id: cif_fix_values 1569 2011-02-09 13:29:24Z adriana 
+;
+_cod_original_sg_symbol_H-M      'P 4/N M M'
+_cod_original_formula_sum        BaFMnP
+_cod_database_code               7203816
+#BEGIN Tags that were not found in dictionaries:
+_pd_proc_ls_prof_cr_factor       18.9899
+_pd_proc_ls_prof_cwr_factor      11.2864
+_pd_proc_ls_prof_cwr_expected    5.1804
+_pd_proc_ls_prof_chi2            4.7466
+_pd_proc_ls_prof_echi2           5.3735
+#END Tags that were not found in dictionaries
+loop_
+_symmetry_equiv_pos_as_xyz
+x,y,z
+-y+1/2,x,z
+-x+1/2,-y+1/2,z
+y,-x+1/2,z
+-x+1/2,y,z
+y,x,z
+x,-y+1/2,z
+-y+1/2,-x+1/2,z
+-x,-y,-z
+y+1/2,-x,-z
+x+1/2,y+1/2,-z
+-y,x+1/2,-z
+x+1/2,-y,-z
+-y,-x,-z
+-x,y+1/2,-z
+y+1/2,x+1/2,-z
+loop_
+_atom_site_label
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_occupancy
+_atom_site_adp_type
+_atom_site_type_symbol
+Ba 0.25000 0.25000 0.33343(17) 0.0167(8) 1.00000 Uani Ba
+Mn 0.25000 0.75000 0.00000 0.013(2) 1.00000 Uani Mn
+P 0.75000 0.75000 0.1444(7) 0.013(2) 1.00000 Uiso P
+F 0.25000 0.75000 0.50000 0.004(3) 1.00000 Uiso F
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+_atom_site_aniso_type_symbol
+Ba 0.0203(7) 0.0203(7) 0.0096(11) 0.00000 0.00000 0.00000 Ba
+Mn 0.0154(18) 0.0154(18) 0.008(3) 0.00000 0.00000 0.00000 Mn
+loop_
+_atom_type_symbol
+_atom_type_scat_Cromer_Mann_a1
+_atom_type_scat_Cromer_Mann_b1
+_atom_type_scat_Cromer_Mann_a2
+_atom_type_scat_Cromer_Mann_b2
+_atom_type_scat_Cromer_Mann_a3
+_atom_type_scat_Cromer_Mann_b3
+_atom_type_scat_Cromer_Mann_a4
+_atom_type_scat_Cromer_Mann_b4
+_atom_type_scat_Cromer_Mann_c
+_atom_type_scat_dispersion_real
+_atom_type_scat_dispersion_imag
+_atom_type_scat_source
+ba 20.33610 3.21600 19.29700 0.27560 10.88800 20.20730 2.69590 167.20200
+2.77310 -1.33400 8.46000
+International_Tables_for_Crystallography_Vol.C(1991)_Tables_6.1.1.4_and_6.1.1.5
+mn 11.28190 5.34090 7.35730 0.34320 3.01930 17.86740 2.24410 83.75430 1.08960
+-0.56800 2.80800
+International_Tables_for_Crystallography_Vol.C(1991)_Tables_6.1.1.4_and_6.1.1.5
+p 6.43450 1.90670 4.17910 27.15700 1.78000 0.52600 1.49080 68.16450 1.11490
+0.28300 0.43400
+International_Tables_for_Crystallography_Vol.C(1991)_Tables_6.1.1.4_and_6.1.1.5
+f 3.53920 10.28250 2.64120 4.29440 1.51700 0.26150 1.02430 26.14760 0.27760
+0.06900 0.05300
+International_Tables_for_Crystallography_Vol.C(1991)_Tables_6.1.1.4_and_6.1.1.5
+loop_
+_geom_angle_atom_site_label_1
+_geom_angle_atom_site_label_2
+_geom_angle_atom_site_label_3
+_geom_angle_site_symmetry_1
+_geom_angle_site_symmetry_2
+_geom_angle_site_symmetry_3
+_geom_angle
+_geom_angle_publ_flag
+? ? ? ? ? ? ? ?
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+_geom_bond_distance
+_geom_bond_publ_flag
+? ? ? ? ? ?
+loop_
+_geom_contact_atom_site_label_1
+_geom_contact_atom_site_label_2
+_geom_contact_distance
+_geom_contact_site_symmetry_1
+_geom_contact_site_symmetry_2
+_geom_contact_publ_flag
+? ? ? ? ? ?
+loop_
+_geom_hbond_atom_site_label_D
+_geom_hbond_atom_site_label_H
+_geom_hbond_atom_site_label_A
+_geom_hbond_site_symmetry_D
+_geom_hbond_site_symmetry_H
+_geom_hbond_site_symmetry_A
+_geom_hbond_distance_DH
+_geom_hbond_distance_HA
+_geom_hbond_distance_DA
+_geom_hbond_angle_DHA
+_geom_hbond_publ_flag
+? ? ? ? ? ? ? ? ? ? ?
+loop_
+_geom_torsion_atom_site_label_1
+_geom_torsion_atom_site_label_2
+_geom_torsion_atom_site_label_3
+_geom_torsion_atom_site_label_4
+_geom_torsion_site_symmetry_1
+_geom_torsion_site_symmetry_2
+_geom_torsion_site_symmetry_3
+_geom_torsion_site_symmetry_4
+_geom_torsion
+_geom_torsion_publ_flag
+? ? ? ? ? ? ? ? ? ?

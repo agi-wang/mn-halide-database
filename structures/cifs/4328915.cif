@@ -1,0 +1,359 @@
+#------------------------------------------------------------------------------
+#$Date: 2016-02-14 06:40:26 +0200 (Sun, 14 Feb 2016) $
+#$Revision: 176432 $
+#$URL: file:///home/coder/svn-repositories/_RELOADED_COD/cod-reloaded/cif/4/32/89/4328915.cif $
+#------------------------------------------------------------------------------
+#
+# This file is available in the Crystallography Open Database (COD),
+# http://www.crystallography.net/
+#
+# All data on this site have been placed in the public domain by the
+# contributors.
+#
+data_4328915
+loop_
+_publ_author_name
+'Toshihiro Yamase'
+'Hirofumi Ishikawa'
+'Hiroko Abe'
+'Keisuke Fukaya'
+'Hiroyuki Nojiri'
+'Hideo Takeuchi'
+_publ_contact_author_address
+?
+_publ_contact_author_email       REDACTED
+_publ_contact_author_fax         ?
+_publ_contact_author_name        'Toshihiro Yamase'
+_publ_contact_author_phone       ?
+_publ_section_title
+;
+ Molecular Magnetism of M~6-Hexagon Ring in D~3d~-Symmetric
+ [(MCl)~6~(XW~9~O~33~)~2~]^12-^ (M=Cu^II^ and Mn^II^, X=Sb^III^ and
+ As^III^)
+;
+_journal_name_full               'Inorganic Chemistry'
+_journal_page_first              4606
+_journal_page_last               4619
+_journal_paper_doi               10.1021/ic202513q
+_journal_volume                  51
+_journal_year                    2012
+_chemical_formula_moiety         'C48 H156 As2 Cl6 Mn6 N12 O72 W18 '
+_chemical_formula_sum            'C48 H156 As2 Cl6 Mn6 N12 O72 W18'
+_chemical_formula_weight         6055.29
+_space_group_IT_number           148
+_symmetry_cell_setting           trigonal
+_symmetry_Int_Tables_number      148
+_symmetry_space_group_name_Hall  '-R 3'
+_symmetry_space_group_name_H-M   'R -3 :H'
+_audit_creation_date             2006-02-13
+_audit_creation_method           'by CrystalStructure v3.5.1'
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                120
+_cell_formula_units_Z            3
+_cell_length_a                   20.12(2)
+_cell_length_b                   20.12(2)
+_cell_length_c                   27.43(3)
+_cell_measurement_reflns_used    26512
+_cell_measurement_temperature    173.1
+_cell_measurement_theta_max      27.5
+_cell_measurement_theta_min      3.0
+_cell_volume                     9616(17)
+_computing_cell_refinement       PROCESS-AUTO
+_computing_data_collection       PROCESS-AUTO
+_computing_data_reduction        CrystalStructure
+_computing_publication_material  'CrystalStructure Ver. 3.5.1'
+_computing_structure_refinement  CRYSTALS
+_computing_structure_solution    SHELXS97
+_diffrn_detector_area_resol_mean 10.00
+_diffrn_measured_fraction_theta_full 0.9945
+_diffrn_measured_fraction_theta_max 0.9945
+_diffrn_measurement_device_type  'Rigaku RAXIS-RAPID'
+_diffrn_measurement_method       \w
+_diffrn_radiation_type           'Mo K\a'
+_diffrn_radiation_wavelength     0.7107
+_diffrn_reflns_av_R_equivalents  0.054
+_diffrn_reflns_limit_h_max       26
+_diffrn_reflns_limit_h_min       -25
+_diffrn_reflns_limit_k_max       23
+_diffrn_reflns_limit_k_min       -26
+_diffrn_reflns_limit_l_max       35
+_diffrn_reflns_limit_l_min       -35
+_diffrn_reflns_number            29640
+_diffrn_reflns_theta_full        27.48
+_diffrn_reflns_theta_max         27.48
+_exptl_absorpt_coefficient_mu    17.387
+_exptl_absorpt_correction_T_max  0.176
+_exptl_absorpt_correction_T_min  0.016
+_exptl_absorpt_correction_type   numerical
+_exptl_absorpt_process_details
+;
+    Higashi, T. (1999). Program for Absorption Correction.
+    Rigaku Corporation, Tokyo, Japan.
+;
+_exptl_crystal_colour            Orange
+_exptl_crystal_density_diffrn    3.137
+_exptl_crystal_description       block
+_exptl_crystal_F_000             8262.00
+_exptl_crystal_size_max          0.23
+_exptl_crystal_size_mid          0.10
+_exptl_crystal_size_min          0.10
+_refine_diff_density_max         1.19
+_refine_diff_density_min         -1.30
+_refine_ls_extinction_method     none
+_refine_ls_goodness_of_fit_ref   1.000
+_refine_ls_number_parameters     245
+_refine_ls_number_reflns         4207
+_refine_ls_R_factor_gt           0.0230
+_refine_ls_shift/su_max          0.0000
+_refine_ls_structure_factor_coef Fsqd
+_refine_ls_weighting_details     'w = 1/[0.7250\s(Fo^2^)]/(4Fo^2^)'
+_refine_ls_weighting_scheme      calc
+_refine_ls_wR_factor_ref         0.0510
+_reflns_number_gt                3656
+_reflns_number_total             4882
+_reflns_threshold_expression     F^2^>2.0\s(F^2^)
+_cod_data_source_file            ic202513q_si_003.cif
+_cod_data_source_block           '_(nBuN)12[(MnCl)6(AsW9O33)2]6H2O'
+_cod_original_cell_volume        9614(16)
+_cod_original_sg_symbol_Hall     '- R 3'
+_cod_original_sg_symbol_H-M      'R -3 '
+_cod_original_formula_sum        'C48 H156 As2 Cl6 Mn6 N12 O72 W18 '
+_cod_database_code               4328915
+loop_
+_symmetry_equiv_pos_as_xyz
+x,y,z
+-x,-y,-z
+x+1/3,y+2/3,z+2/3
+-x+1/3,-y+2/3,-z+2/3
+x+2/3,y+1/3,z+1/3
+-x+2/3,-y+1/3,-z+1/3
+-y,x-y,z
+y,-x+y,-z
+-y+1/3,x-y+2/3,z+2/3
+y+1/3,-x+y+2/3,-z+2/3
+-y+2/3,x-y+1/3,z+1/3
+y+2/3,-x+y+1/3,-z+1/3
+-x+y,-x,z
+x-y,x,-z
+-x+y+1/3,-x+2/3,z+2/3
+x-y+1/3,x+2/3,-z+2/3
+-x+y+2/3,-x+1/3,z+1/3
+x-y+2/3,x+1/3,-z+1/3
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_adp_type
+_atom_site_occupancy
+_atom_site_symmetry_multiplicity
+_atom_site_calc_flag
+_atom_site_refinement_flags
+W(1) W 0.23546(2) 0.68140(2) 0.45102(1) 0.01573(9) Uani 1.00 1 d .
+W(2) W 0.13338(2) 0.58782(2) 0.55240(1) 0.01351(9) Uani 1.00 1 d .
+W(3) W 0.24133(2) 0.77878(2) 0.55381(1) 0.01398(9) Uani 1.00 1 d .
+As(1) As 0.3333 0.6667 0.56808(5) 0.0124(3) Uani 1.00 1 d .
+Mn(1) Mn 0.18416(6) 0.68718(6) 0.66753(4) 0.0155(3) Uani 1.00 1 d .
+Cl(1) Cl 0.0768(1) 0.7055(1) 0.68117(8) 0.0287(6) Uani 1.00 1 d .
+O(1) O 0.2041(3) 0.6868(3) 0.3938(2) 0.022(2) Uani 1.00 1 d .
+O(2) O 0.0353(3) 0.5312(3) 0.5549(2) 0.023(2) Uani 1.00 1 d .
+O(3) O 0.2218(3) 0.8525(3) 0.5575(2) 0.019(2) Uani 1.00 1 d .
+O(4) O 0.2529(3) 0.5966(3) 0.4446(2) 0.015(1) Uani 1.00 1 d .
+O(5) O 0.1391(3) 0.6098(3) 0.4821(2) 0.018(2) Uani 1.00 1 d .
+O(6) O 0.2319(3) 0.7642(3) 0.4821(2) 0.019(2) Uani 1.00 1 d .
+O(7) O 0.1437(3) 0.6907(3) 0.5577(2) 0.016(1) Uani 1.00 1 d .
+O(8) O 0.3526(3) 0.8390(3) 0.5416(2) 0.018(2) Uani 1.00 1 d .
+O(9) O 0.2609(3) 0.6751(3) 0.5352(2) 0.014(1) Uani 1.00 1 d .
+O(10) O 0.1610(3) 0.5979(3) 0.6169(2) 0.016(1) Uani 1.00 1 d .
+O(11) O 0.2640(3) 0.7667(3) 0.6168(2) 0.015(1) Uani 1.00 1 d .
+O(12) O 0.3535(3) 0.9082(3) 0.4478(2) 0.038(2) Uani 1.00 1 d .
+N(1) N 0.0074(4) 0.6330(4) 0.4694(3) 0.028(2) Uani 1.00 1 d .
+N(2) N 0.1959(4) 0.9001(4) 0.6883(3) 0.043(3) Uani 1.00 1 d .
+C(1) C 0.0370(5) 0.7180(5) 0.4747(3) 0.034(3) Uani 1.00 1 d .
+C(2) C 0.0841(5) 0.7607(5) 0.4284(4) 0.036(3) Uani 1.00 1 d .
+C(3) C 0.1296(6) 0.8494(5) 0.4381(4) 0.048(3) Uani 1.00 1 d .
+C(4) C 0.1813(6) 0.8942(6) 0.3929(4) 0.067(4) Uani 1.00 1 d .
+C(5) C 0.1550(8) 0.9450(9) 0.6720(6) 0.041(4) Uiso 0.67 1 d P
+C(6) C 0.121(1) 0.910(1) 0.6212(7) 0.061(5) Uiso 0.67 1 d P
+C(7) C 0.0680(9) 0.942(1) 0.6091(6) 0.123(8) Uani 1.00 1 d .
+C(8) C 0.0505(8) 0.9120(9) 0.5545(5) 0.118(7) Uani 1.00 1 d .
+C(9) C 0.132(2) 0.890(2) 0.660(1) 0.042(8) Uiso 0.33 1 d P
+C(10) C 0.139(2) 0.964(2) 0.642(1) 0.050(9) Uiso 0.33 1 d P
+loop_
+_atom_site_aniso_label
+_atom_site_aniso_U_11
+_atom_site_aniso_U_22
+_atom_site_aniso_U_33
+_atom_site_aniso_U_12
+_atom_site_aniso_U_13
+_atom_site_aniso_U_23
+W(1) 0.0166(2) 0.0176(2) 0.0134(2) 0.0089(1) -0.0018(1) 0.0001(1)
+W(2) 0.0119(2) 0.0145(2) 0.0137(2) 0.0063(1) -0.0013(1) -0.0005(1)
+W(3) 0.0151(2) 0.0139(2) 0.0141(2) 0.0081(1) -0.0008(1) 0.0007(1)
+As(1) 0.0124(4) 0.0124(4) 0.0124(8) 0.0062(2) 0.0000 0.0000
+Mn(1) 0.0151(6) 0.0141(6) 0.0162(7) 0.0064(5) 0.0012(5) -0.0002(5)
+Cl(1) 0.023(1) 0.034(1) 0.035(1) 0.018(1) 0.000(1) -0.004(1)
+O(1) 0.023(3) 0.025(3) 0.017(3) 0.011(3) -0.003(3) 0.000(3)
+O(2) 0.012(3) 0.024(3) 0.029(4) 0.007(3) -0.000(3) 0.000(3)
+O(3) 0.018(3) 0.016(3) 0.025(4) 0.010(3) 0.002(3) 0.001(3)
+O(4) 0.019(3) 0.016(3) 0.011(3) 0.011(2) -0.009(2) -0.004(2)
+O(5) 0.019(3) 0.015(3) 0.017(3) 0.007(3) -0.003(2) -0.001(2)
+O(6) 0.023(3) 0.016(3) 0.023(4) 0.013(3) -0.003(3) 0.001(2)
+O(7) 0.015(3) 0.015(3) 0.016(3) 0.005(2) 0.001(2) -0.000(2)
+O(8) 0.018(3) 0.016(3) 0.020(3) 0.009(3) 0.001(2) 0.005(2)
+O(9) 0.012(3) 0.014(3) 0.018(3) 0.008(2) 0.001(2) 0.006(2)
+O(10) 0.013(3) 0.020(3) 0.013(3) 0.008(2) -0.002(2) -0.002(2)
+O(11) 0.014(3) 0.012(3) 0.016(3) 0.003(2) 0.002(2) 0.002(2)
+O(12) 0.040(4) 0.031(4) 0.036(4) 0.013(3) 0.002(3) 0.018(3)
+N(1) 0.029(4) 0.019(4) 0.032(5) 0.010(3) -0.013(4) -0.004(3)
+N(2) 0.047(5) 0.049(5) 0.043(6) 0.032(5) 0.003(4) 0.013(4)
+C(1) 0.033(6) 0.033(6) 0.041(7) 0.019(5) -0.006(5) -0.001(5)
+C(2) 0.035(6) 0.025(5) 0.046(7) 0.014(5) -0.015(5) -0.002(5)
+C(3) 0.048(7) 0.034(6) 0.053(8) 0.015(5) -0.008(6) -0.001(5)
+C(4) 0.063(8) 0.047(7) 0.07(1) 0.014(6) 0.011(7) 0.024(7)
+C(7) 0.10(1) 0.19(2) 0.10(1) 0.10(1) -0.03(1) 0.02(1)
+C(8) 0.10(1) 0.17(2) 0.08(1) 0.06(1) 0.03(1) 0.04(1)
+loop_
+_atom_type_symbol
+_atom_type_description
+_atom_type_scat_dispersion_real
+_atom_type_scat_dispersion_imag
+_atom_type_scat_source
+C C 0.003 0.002
+;
+International Tables for Crystallography
+(1992, Vol. C, Tables 4.2.6.8 and 6.1.1.4)
+;
+N N 0.006 0.003
+;
+International Tables for Crystallography
+(1992, Vol. C, Tables 4.2.6.8 and 6.1.1.4)
+;
+As As 0.050 2.006
+;
+International Tables for Crystallography
+(1992, Vol. C, Tables 4.2.6.8 and 6.1.1.4)
+;
+W W -0.849 6.872
+;
+International Tables for Crystallography
+(1992, Vol. C, Tables 4.2.6.8 and 6.1.1.4)
+;
+Mn Mn 0.337 0.728
+;
+International Tables for Crystallography
+(1992, Vol. C, Tables 4.2.6.8 and 6.1.1.4)
+;
+Cl Cl 0.148 0.159
+;
+International Tables for Crystallography
+(1992, Vol. C, Tables 4.2.6.8 and 6.1.1.4)
+;
+O O 0.011 0.006
+;
+International Tables for Crystallography
+(1992, Vol. C, Tables 4.2.6.8 and 6.1.1.4)
+;
+H H 0.000 0.000
+;
+International Tables for Crystallography
+(1992, Vol. C, Table 6.1.1.4)
+;
+loop_
+_geom_angle_atom_site_label_1
+_geom_angle_atom_site_label_2
+_geom_angle_atom_site_label_3
+_geom_angle
+_geom_angle_publ_flag
+O(1) W(1) O(4) 102.1(3) yes
+O(1) W(1) O(5) 100.8(2) yes
+O(1) W(1) O(6) 100.3(3) yes
+O(1) W(1) O(9) 170.4(3) yes
+O(4) W(1) O(5) 86.5(2) yes
+O(4) W(1) O(6) 157.6(2) yes
+O(4) W(1) O(9) 84.3(2) yes
+O(5) W(1) O(6) 89.6(2) yes
+O(5) W(1) O(9) 72.3(2) yes
+O(6) W(1) O(9) 73.5(2) yes
+O(2) W(2) O(5) 96.2(2) yes
+O(2) W(2) O(7) 100.1(3) yes
+O(2) W(2) O(9) 168.3(2) yes
+O(2) W(2) O(10) 102.6(2) yes
+O(5) W(2) O(7) 82.7(2) yes
+O(5) W(2) O(9) 73.3(2) yes
+O(5) W(2) O(10) 159.9(2) yes
+O(7) W(2) O(9) 74.1(2) yes
+O(7) W(2) O(10) 86.9(2) yes
+O(9) W(2) O(10) 87.3(2) yes
+O(3) W(3) O(6) 98.1(3) yes
+O(3) W(3) O(7) 103.2(2) yes
+O(3) W(3) O(9) 170.5(2) yes
+O(3) W(3) O(11) 103.8(3) yes
+O(6) W(3) O(7) 86.5(2) yes
+O(6) W(3) O(9) 72.6(2) yes
+O(6) W(3) O(11) 157.8(3) yes
+O(7) W(3) O(9) 74.7(2) yes
+O(7) W(3) O(11) 91.9(2) yes
+O(9) W(3) O(11) 85.6(2) yes
+Cl(1) Mn(1) O(10) 113.4(2) yes
+Cl(1) Mn(1) O(11) 112.8(2) yes
+O(10) Mn(1) O(11) 88.4(2) yes
+W(1) O(5) W(2) 121.5(2) yes
+W(1) O(6) W(3) 122.1(3) yes
+W(2) O(7) W(3) 119.7(3) yes
+W(1) O(9) W(2) 92.9(2) yes
+W(1) O(9) W(3) 91.5(2) yes
+W(1) O(9) As(1) 134.4(3) yes
+W(2) O(9) W(3) 90.8(2) yes
+W(2) O(9) As(1) 118.1(2) yes
+W(3) O(9) As(1) 118.5(2) yes
+W(2) O(10) Mn(1) 130.5(3) yes
+W(3) O(11) Mn(1) 124.9(2) yes
+C(2) C(1) N(1) 109.4(8) yes
+C(3) C(2) C(1) 109.7(8) yes
+C(4) C(3) C(2) 111.1(9) yes
+C(6) C(5) N(2) 103(1) yes
+C(7) C(6) C(5) 104(1) yes
+C(8) C(7) C(10) 130(2) yes
+C(8) C(7) C(6) 96(1) yes
+C(10) C(9) N(2) 113(2) yes
+C(7) C(10) C(9) 106(2) yes
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_distance
+_geom_bond_publ_flag
+W(1) O(1) 1.716(5) yes
+W(1) O(4) 1.915(6) yes
+W(1) O(5) 1.941(4) yes
+W(1) O(6) 1.904(6) yes
+W(1) O(9) 2.382(5) yes
+W(2) O(2) 1.717(4) yes
+W(2) O(5) 1.969(5) yes
+W(2) O(7) 1.980(6) yes
+W(2) O(9) 2.321(4) yes
+W(2) O(10) 1.835(5) yes
+W(3) O(3) 1.715(6) yes
+W(3) O(6) 1.984(5) yes
+W(3) O(7) 1.878(4) yes
+W(3) O(8) 1.970(5) yes
+W(3) O(9) 2.365(6) yes
+W(3) O(11) 1.834(5) yes
+As(1) O(9) 1.791(6) yes
+Mn(1) Cl(1) 2.395(3) yes
+Mn(1) O(10) 2.129(5) yes
+Mn(1) O(11) 2.123(4) yes
+N(1) C(1) 1.51(1) yes
+N(2) C(5) 1.56(2) yes
+N(2) C(9) 1.43(4) yes
+C(1) C(2) 1.56(1) yes
+C(2) C(3) 1.57(1) yes
+C(3) C(4) 1.58(1) yes
+C(5) C(6) 1.56(2) yes
+C(6) C(7) 1.53(3) yes
+C(7) C(8) 1.59(2) yes
+C(7) C(10) 1.56(4) yes
+C(9) C(10) 1.50(5) yes

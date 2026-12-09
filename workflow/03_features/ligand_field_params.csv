@@ -1,0 +1,31 @@
+﻿# Ligand-field / nephelauxetic reference parameters for Mn(II) d-d emission
+# Sources (open literature, retrieved 2026-10-10):
+#   - Jorgensen, "Modern Aspects of Ligand Field Theory", 1971 (h values)
+#   - Orgel-Griffith free-ion: B0(Mn2+) = 960 cm-1, C0(Mn2+) = 3325 cm-1
+#     (ref: Chem. Phys. 1974, 61, 3048)
+#   - Experimental 10Dq / B for octahedral Mn2+ hosts:
+#     Angew. Chem. 2023, 202309212 (Zn2GeO4:Mn, Zn[B2(SO4)4]:Mn, halides)
+# Nephelauxetic ratio beta = B(complex)/B(free) = 1 - h*k, with k(Mn2+) = 0.07
+# Smaller beta => more covalent => larger nephelauxetic reduction => redder d-d.
+
+ligand,h,beta,notes
+F,0.8,0.944,hardest; minimal covalency
+O,1.0,0.930,oxide / aqua; weak covalency
+N,1.4,0.902,amine / ammine
+Cl,2.0,0.860,soft halide
+CN,2.1,0.853,strong pi-acceptor
+Br,2.3,0.839,MnBr set dominant halide
+I,2.7,0.811,softest halide
+S,2.0,0.860,soft donor (est. ~Cl)
+P,2.0,0.860,soft donor (est. ~Cl)
+
+# Free ion
+Mn2+_free_B0,,960,Orgel-Griffith
+Mn2+_free_C0,,3325,Orgel-Griffith
+
+# Experimental compound-class references (octahedral Mn2+)
+compound,10Dq_cm-1,B_cm-1,E_dd_cm-1,notes
+fluorides,10500,~900,~18000,10Dq 10000-11000
+chlorides,8500,~860,~17000,10Dq ~8500
+Zn2GeO4:Mn,10910,833,18657,536 nm green; Dq/B=1.31
+Zn[B2(SO4)4]:Mn,,729,,exceptionally ionic => blue-shift

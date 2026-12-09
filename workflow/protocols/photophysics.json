@@ -1,0 +1,268 @@
+{
+  "version": "mn-photophysics-v1",
+  "scope": "Neutral, intact mononuclear high-spin Mn(II) phosphoryl complexes. Other coordination families require a separate electronic-state model.",
+  "owner": "Mn research / Codex",
+  "pilot": "7033488",
+  "mechanism": {
+    "states": [
+      "ligand_S1",
+      "ligand_T1",
+      "Mn_emitting_quartet"
+    ],
+    "ground_state": "Mn high-spin sextet; 6A1 is an approximate tetrahedral label, not an imposed symmetry",
+    "excitation": "An absorbed photon branches into ligand S1 or direct Mn absorption. Direct Mn relaxation into the emitting manifold has a separate evidence-bearing yield; early loss is retained.",
+    "emitting_state": "Lowest verified Mn-centered quartet, approximately 4T1(G); track composition through geometry changes instead of assuming root number is constant.",
+    "rate_model": "Weak excitation, independent first-order population kinetics, one emitting Mn center. Includes ligand ISC, forward transfer, back transfer, ligand losses, Mn radiative and nonradiative loss.",
+    "rate_parameters": [
+      "k_isc",
+      "k_s_loss",
+      "k_transfer",
+      "k_t_loss",
+      "k_back_transfer",
+      "k_r",
+      "k_nr"
+    ],
+    "rate_unit": "s^-1",
+    "conditions_required": [
+      "temperature_K",
+      "excitation_nm",
+      "sample_state",
+      "structure_id"
+    ],
+    "yield_definition": "Mn photons emitted per absorbed photon. An intrinsic Mn yield is a different observable from a ligand-sensitized total PLQY.",
+    "simplified_limit": "PLQY = eta_population * k_r / (k_r + k_nr) only when back transfer and additional channels can be eliminated.",
+    "lifetime_definition": "Intensity-weighted mean emission time from the complete population dynamics; not automatically a monoexponential fitted lifetime."
+  },
+  "paths": [
+    {
+      "id": "structure",
+      "name": "CIF → 物理模型",
+      "requires": [],
+      "method": "CIF identity, complete molecule, explicit charge 0 / sextet, solvent and packing inventory",
+      "output": "Source coordinates and charge/spin evidence",
+      "gate": "Identity and atom order checked; do not infer spin by electron parity alone"
+    },
+    {
+      "id": "ground",
+      "name": "基态结构与振动",
+      "requires": [
+        "structure"
+      ],
+      "method": "Existing spGFN2-xTB optimization/Hessian + PBE0/def2-SVP single point",
+      "output": "Coordinates, signed modes, atomic populations",
+      "gate": "Numerical convergence is separate from being a minimum; all negative internal modes retained"
+    },
+    {
+      "id": "environment",
+      "name": "晶体环境与构型",
+      "requires": [
+        "structure"
+      ],
+      "method": "Compare CIF geometry and molecular relaxation; then justified periodic or embedded environment",
+      "output": "Environment definition, embedding convergence, conformer sensitivity",
+      "gate": "No arbitrary point charges; lattice solvent, disorder, polarization and boundaries must be explicit"
+    },
+    {
+      "id": "multiplets",
+      "name": "Mn 多重态与态归属",
+      "requires": [
+        "structure"
+      ],
+      "method": "Pilot: scalar-relativistic X2C + AMFI / ANO-RCC-MB reference-orbital preparation; review Mn 3d orbitals before CASSCF(5e,5o), sextet + all 24 d5 quartet roots at frozen CIF geometry. EXPBAS projection to ANO-RCC-VDZP and convergence checks remain unexecuted.",
+      "output": "Spin-free energies, active-orbital composition, state character",
+      "gate": "Verify five Mn 3d-dominated active orbitals and convergence. Dynamic correlation, ligand-active-space and basis sensitivity remain necessary"
+    },
+    {
+      "id": "absorption",
+      "name": "吸收峰与激发态谱",
+      "requires": [
+        "ground",
+        "environment",
+        "multiplets"
+      ],
+      "method": "Vertical excitations and transition strengths at ground-state geometry: ligand singlet/triplet and charge-transfer states with a validated response or expanded multireference model; spin-forbidden Mn transitions require SOC. State explicit broadening, polarization and solvent/crystal model.",
+      "output": "Absorption spectrum, major peak wavelengths and state assignments; distinguish absorption from photoluminescence excitation (PLE)",
+      "gate": "Mn-only CAS(5,5) does not cover ligand absorption. Check root coverage, oscillator strengths, response stability, spectral convention and environment; never infer a peak from the KS gap."
+    },
+    {
+      "id": "emission_geometry",
+      "name": "发光态几何与发射能",
+      "requires": [
+        "multiplets",
+        "environment"
+      ],
+      "method": "Track the Mn quartet during excited-state relaxation; calculate sextet and quartet energies at the same emitting geometry with balanced dynamic correlation",
+      "output": "Vertical emission energy and relaxed-state geometries; vibronic spectrum needed for peak wavelength",
+      "gate": "A gap at ground-state geometry is not an emission peak; check root tracking, geometry convergence and environment"
+    },
+    {
+      "id": "radiative",
+      "name": "SOC 与辐射速率",
+      "requires": [
+        "multiplets",
+        "emission_geometry"
+      ],
+      "method": "RASSI spin-orbit state interaction, transition moments, sum over final sextet sublevels and thermal average over emitting sublevels",
+      "output": "k_r(T), transition strengths and sublevel energies",
+      "gate": "SOC and root-space convergence, optical environment and vibronic intensity corrections; a frozen-CIF pilot is not a validated emission rate"
+    },
+    {
+      "id": "nonradiative",
+      "name": "振电耦合与非辐射",
+      "requires": [
+        "emission_geometry",
+        "ground"
+      ],
+      "method": "State-specific Hessians, mode overlap, displacement/Huang–Rhys factors, SOC/nonadiabatic coupling and thermally activated channels",
+      "output": "k_nr(T) and channel decomposition",
+      "gate": "No rate from a ground-state frequency alone; consistent state identity, stable Hessians and explicit model validity"
+    },
+    {
+      "id": "sensitization",
+      "name": "配体吸收与能量传递",
+      "requires": [
+        "multiplets",
+        "environment"
+      ],
+      "method": "Ligand singlet/triplet and charge-transfer states; excitation-dependent initial populations, ISC, forward/back transfer and competing loss",
+      "output": "Excitation branching and transfer/loss rates",
+      "gate": "Ligand reference energies are anchors, not transfer efficiencies; do not set eta_population to one without evidence"
+    },
+    {
+      "id": "observables",
+      "name": "动力学 → 波长 / PLQY / 寿命",
+      "requires": [
+        "radiative",
+        "nonradiative",
+        "sensitization"
+      ],
+      "method": "Solve the three-state population generator; combine with an independently computed emission spectrum",
+      "output": "Conditional PLQY and intensity-weighted mean lifetime; spectrum peak wavelength",
+      "gate": "All rates have values, units, conditions and provenance. Unknown is not zero; optical wavelength cannot come from a KS gap"
+    },
+    {
+      "id": "ranges",
+      "name": "范围与敏感性",
+      "requires": [
+        "absorption",
+        "observables"
+      ],
+      "method": "Evaluate explicit, source-backed scenarios varying geometry, environment, method, active space or rates; track the same assigned band and retain extrema provenance",
+      "output": "Scenario envelope for absorption/emission peak, PLQY and mean emission time; identify the scenarios producing each endpoint",
+      "gate": "Not a statistical prediction interval, not guaranteed continuous bounds, not FWHM. No unsupported parameter bounds or invented 95% coverage; calibrate against independent experiments before predictive claims."
+    },
+    {
+      "id": "validation",
+      "name": "同条件实验验证",
+      "requires": [
+        "observables",
+        "absorption"
+      ],
+      "method": "Match structure, phase, temperature, excitation, detection channel and sample; keep calibration and independent validation separate",
+      "output": "Residuals and uncertainty against held-out experimental observations",
+      "gate": "No same-observation calibration/validation; no claims from a few in-family fits"
+    }
+  ],
+  "software": {
+    "engine": "OpenMolcas",
+    "version": "26.10",
+    "source": "https://gitlab.com/Molcas/OpenMolcas",
+    "commit": "32a60dfd712fb951e66e775fd4a515b5b65a5ac3",
+    "image": "mn-openmolcas:26.10-32a60df",
+    "execution_scope": "One native CPU pilot at a time, no GPU or change to existing services",
+    "cpus": 16,
+    "memory_gib": 32
+  },
+  "references": [
+    "https://molcas.gitlab.io/OpenMolcas/sphinx/users.guide/programs/rasscf.html",
+    "https://molcas.gitlab.io/OpenMolcas/sphinx/users.guide/programs/rassi.html",
+    "https://www.faccts.de/docs/orca/6.1/manual/contents/spectroscopyproperties/esd.html",
+    "https://doi.org/10.1039/c4dt03694h",
+    "https://doi.org/10.1039/d0dt01659d",
+    "https://doi.org/10.1039/d1nj02053f",
+    "https://molcas.gitlab.io/OpenMolcas/sphinx/users.guide/programs/expbas.html",
+    "https://molcas.gitlab.io/OpenMolcas/sphinx/users.guide/programs/scf.html"
+  ],
+  "uncertainty": {
+    "default_output": "conditional_scenario_envelope",
+    "confidence_level": null,
+    "calibration_status": "not_done",
+    "scenario_axes": [
+      "geometry",
+      "environment",
+      "electronic_structure_method",
+      "basis",
+      "active_space",
+      "soc_root_space",
+      "temperature_K",
+      "rate_parameters"
+    ],
+    "requirements": [
+      "All scenarios retain sources and conditions",
+      "Same molecule and assigned spectral band",
+      "Environment/temperature changes are explicit axes",
+      "Statistical coverage requires independent calibration"
+    ]
+  },
+  "pilot_run_directory": "7033488/reference-mb-resume",
+  "calculation": {
+    "reference_basis": "ANO-RCC-MB",
+    "target_basis": "ANO-RCC-VDZP",
+    "reference_time_limit_s": 1800,
+    "integral_reuse": "Same geometry/basis only; verify every retained reference scratch checksum before multiplets.",
+    "basis_expansion": "Use official EXPBAS after minimum-basis orbital review. Expanded basis remains a separate, unexecuted convergence check.",
+    "convergence_policy": "Keep engine default numerical convergence thresholds; minimum basis is orbital preparation, not a converged optical prediction.",
+    "previous_attempt": "7033488/reference-run.json",
+    "previous_outcome": "Two-hour ANO-RCC-VDZP reference limit reached without a converged SCF output; evidence retained.",
+    "checkpoint_continuation": {
+      "source_attempt": "7033488/reference-mb",
+      "outcome": "30 minute limit reached after completed integrals and 17 SCF iterations; not converged",
+      "current_attempt": "7033488/reference-mb-resume",
+      "policy": "One explicit bounded continuation from the verified UHF orbitals and all retained integrals; no GATEWAY/SEWARD rerun or relaxed thresholds; no automatic retry",
+      "status": "failed",
+      "finished_at_utc": "2026-11-16T13:23:13Z",
+      "result": "Time-limited reference ended after 30 SCF iterations without convergence or reference.UnaOrb; no multiplets were started.",
+      "occupation_restart": "Pinned NoSym UHF reader reset Fermi/EDIIS despite using the correct checkpoint. Orbitals and integrals were reused; optimizer history was not continuous.",
+      "next_step": "Review explicit occupied alpha/beta input and numerical convergence before any separately prepared attempt; no automatic restart."
+    }
+  },
+  "benchmark": {
+    "decision": "User selected existing published DPEPO-Cl benchmark on 2026-11-16",
+    "structure_id": "7033488",
+    "source_doi": "10.1039/c4dt03694h",
+    "source_file": "00_raw/literature/c4dt03694h.pdf",
+    "source_file_sha256": "19ad3304fef94b9b5622178560bf52bb5674c03625b6ba29256223e1c6fdda1c",
+    "pdf_page": 5,
+    "locators": [
+      "Table 2 compound 1",
+      "Figure 3 caption"
+    ],
+    "sample_state": "solid",
+    "temperature_K": 298,
+    "emission_excitation_nm": 303,
+    "plqy_excitation_nm": null,
+    "lifetime_excitation_nm": null,
+    "atmosphere": null,
+    "solid_form_detail": null,
+    "comparison_only": {
+      "emission_peak_nm": 507,
+      "total_plqy_fraction": 0.32,
+      "lifetime_s": 0.0022,
+      "plqy_error_as_reported": "Error +/-2%; interpretation not assumed"
+    },
+    "target_use": "Validation targets only; do not fit them as model inputs or infer intrinsic rates from unmatched conditions.",
+    "model_gap": "Initial electronic calculation is an isolated intact molecule at frozen CIF geometry; lattice ethanol and crystal packing are not yet included.",
+    "fixed_conditions": [
+      "structure_id",
+      "sample_state",
+      "temperature_K"
+    ],
+    "remaining_model_axes": [
+      "basis",
+      "active_space",
+      "soc_root_space",
+      "environment",
+      "emitting_state_geometry"
+    ]
+  }
+}

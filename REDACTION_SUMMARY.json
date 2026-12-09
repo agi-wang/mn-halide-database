@@ -1,0 +1,65 @@
+{
+  "cif_files_modified": 237,
+  "cif_emails_removed": 245,
+  "tables": {
+    "measurements.csv": {
+      "rows": 12194,
+      "blanked_nonempty_cells": {
+        "channel_evidence_json": 108,
+        "channel_review_note": 108,
+        "cond_evidence": 2602,
+        "notes": 12159,
+        "rt_evidence_quote": 7700,
+        "rt_notes": 9488,
+        "source_evidence_json": 103,
+        "sp_condition_evidence": 175,
+        "sp_evidence_context": 806,
+        "sp_evidence_quote": 771,
+        "sp_evidence_recovery_note": 91,
+        "sp_review_note": 2707,
+        "structure_link_note": 2678
+      }
+    },
+    "reviewed_structure_properties.csv": {
+      "rows": 103,
+      "blanked_nonempty_cells": {
+        "channel_evidence_json": 103,
+        "channel_review_note": 103,
+        "cond_evidence": 54,
+        "notes": 83,
+        "rt_evidence_quote": 103,
+        "rt_notes": 83,
+        "source_evidence_json": 103,
+        "sp_condition_evidence": 54,
+        "sp_evidence_context": 103,
+        "sp_evidence_quote": 83,
+        "sp_evidence_recovery_note": 12,
+        "sp_review_note": 102,
+        "structure_link_note": 83
+      }
+    },
+    "reviewed_structure_properties_expanded.csv": {
+      "rows": 185,
+      "blanked_nonempty_cells": {
+        "channel_evidence": 185,
+        "channel_evidence_json": 105,
+        "channel_review_note": 105,
+        "cond_evidence": 91,
+        "notes": 165,
+        "rt_evidence_quote": 128,
+        "rt_notes": 112,
+        "source_evidence_json": 101,
+        "sp_condition_evidence": 71,
+        "sp_evidence_context": 185,
+        "sp_evidence_quote": 165,
+        "sp_evidence_recovery_note": 11,
+        "sp_review_note": 184,
+        "structure_link_note": 165
+      }
+    }
+  },
+  "conditions_temperature_text_normalized": 2,
+  "additional_contact_fields_redacted_cif_count": 270,
+  "distinct_cifs_with_contact_redactions": 273,
+  "contact_redaction_manifest": "CIF_CONTACT_PRIVACY.csv"
+}
