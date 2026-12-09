@@ -4,7 +4,7 @@ Research code for extracting and reviewing literature measurements, deriving cry
 
 ## Reproduce the reviewed baseline
 
-Python 3.9.6 and the versions in `requirements-baseline.txt` were used for the check below. A full clone of this repository is large (approximately 1.1 GB when checked out).
+Python 3.9.6 and the versions in `requirements-baseline.txt` were used for the check below. A full clone of this repository is large (approximately 1.1 GB when checked out). The commands below assume a macOS or Linux shell with symbolic-link support; Windows users can use WSL.
 
 ```sh
 git clone https://github.com/agi-wang/mn-halide-database.git
